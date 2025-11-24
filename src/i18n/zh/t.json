@@ -1,0 +1,6 @@
+{
+    "auth": {
+        "loginSuccess": "登录成功",
+        "invalidCredentials": "用户名或密码不正确"
+    }
+}

@@ -1,0 +1,6 @@
+{
+    "auth": {
+        "loginSuccess": "Đăng nhập thành công",
+        "invalidCredentials": "Tên đăng nhập hoặc mật khẩu không đúng"
+    }
+}

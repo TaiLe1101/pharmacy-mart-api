@@ -1,0 +1,13 @@
+{
+    "common": {
+        "invalidInput": "Invalid input data"
+    },
+    "auth": {
+        "loginSuccess": "Login successful",
+        "invalidCredentials": "Username or password is incorrect"
+    },
+
+    "loanContract": {
+        "createLoanContractSuccess": "Loan contract created successfully"
+    }
+}
