@@ -70,7 +70,7 @@ export class Product extends BaseEntity {
     @Column({
         name: 'images',
         type: 'json',
-        default: '[]',
+        nullable: true,
         comment: 'Mảng URL ảnh sản phẩm',
     })
     images: string[];

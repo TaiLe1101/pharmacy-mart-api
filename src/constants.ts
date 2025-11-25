@@ -91,6 +91,34 @@ export const PERMISSIONS_KEY = {
         },
     },
 
+    product: {
+        view_products: {
+            name: 'view_products',
+            desc: 'Xem danh sách sản phẩm',
+            groupName: 'product',
+        },
+        view_detail_product: {
+            name: 'view_detail_product',
+            desc: 'Xem chi tiết sản phẩm',
+            groupName: 'product',
+        },
+        create_product: {
+            name: 'create_product',
+            desc: 'Tạo sản phẩm',
+            groupName: 'product',
+        },
+        edit_product: {
+            name: 'edit_product',
+            desc: 'Chỉnh sửa sản phẩm',
+            groupName: 'product',
+        },
+        delete_product: {
+            name: 'delete_product',
+            desc: 'Xóa sản phẩm',
+            groupName: 'product',
+        },
+    },
+
     article_category: {
         view_article_categories: {
             name: 'view_article_categories',
