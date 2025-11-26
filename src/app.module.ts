@@ -13,8 +13,8 @@ import { Category } from '@/entities/category.entity';
 import { MediaFolder } from '@/entities/media-folder.entity';
 import { MediaFile } from '@/entities/media_file.entity';
 import { Permission } from '@/entities/permission.entity';
-import { Product } from '@/entities/product.entity';
 import { ProductVariant } from '@/entities/product-variant.entity';
+import { Product } from '@/entities/product.entity';
 import { RolePermission } from '@/entities/role-permission.entity';
 import { Role } from '@/entities/role.entity';
 import { SystemConfig } from '@/entities/system-config.entity';
@@ -29,6 +29,7 @@ import { CategoryModule } from './modules/category/category.module';
 import { MediaModule } from './modules/media/media.module';
 import { PermissionModule } from './modules/permission/permission.module';
 import { ProductModule } from './modules/product/product.module';
+import { ProductVariantModule } from './modules/product-variant/product-variant.module';
 import { RolePermissionModule } from './modules/role-permission/role-permission.module';
 import { RoleModule } from './modules/role/role.module';
 import { SystemConfigModule } from './modules/system-config/system-config.module';
@@ -121,6 +122,7 @@ import { UserRoleModule } from './modules/user-role/user-role.module';
         RoleModule,
         CategoryModule,
         ProductModule,
+        ProductVariantModule,
         SystemConfigModule,
         MediaModule,
     ],

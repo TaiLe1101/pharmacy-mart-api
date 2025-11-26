@@ -257,6 +257,34 @@ export const PERMISSIONS_KEY = {
         },
     },
 
+    product_variant: {
+        view_product_variants: {
+            name: 'view_product_variants',
+            desc: 'Xem danh sách biến thể sản phẩm',
+            groupName: 'product_variant',
+        },
+        create_product_variant: {
+            name: 'create_product_variant',
+            desc: 'Tạo biến thể sản phẩm',
+            groupName: 'product_variant',
+        },
+        update_product_variant: {
+            name: 'update_product_variant',
+            desc: 'Cập nhật biến thể sản phẩm',
+            groupName: 'product_variant',
+        },
+        view_detail_product_variant: {
+            name: 'view_detail_product_variant',
+            desc: 'Xem chi tiết biến thể sản phẩm',
+            groupName: 'product_variant',
+        },
+        delete_product_variant: {
+            name: 'delete_product_variant',
+            desc: 'Xóa biến thể sản phẩm',
+            groupName: 'product_variant',
+        },
+    },
+
     system_user: {
         view_system_users: {
             name: 'view_system_users',
